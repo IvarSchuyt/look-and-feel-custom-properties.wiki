@@ -1,3 +1,2 @@
-![image](https://user-images.githubusercontent.com/112855849/209096406-651f3db2-d340-47a4-9176-88486fcb8f47.png)
-![image](https://user-images.githubusercontent.com/112855849/209096527-2fb46e36-6744-43bb-baae-047944edcab1.png)
-![image](https://user-images.githubusercontent.com/112855849/209096579-8ef2490c-cae1-4733-99e8-f69e95e15b27.png)
+![image](https://user-images.githubusercontent.com/112855849/209105654-41748ff7-d837-44eb-b980-bc900d5d957b.png)
+Ik heb een aantal veelvoorkomende kleuren een eigen custom property gegeven. Krijn wees erop dat als je deze properties hebt, je makkelijk een dark-mode kan maken door ze met een media query te veranderen. IK heb dus custom properties en een media-query gebruikt.
